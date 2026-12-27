@@ -344,6 +344,10 @@
   person: travis-ramsey
   variants:
     - "Travis Ramsey"
+- canonical: "Ujwal Srinivas"
+  person: ujwal-srinivas
+  variants:
+    - "Ujwal Srinivas"
 - canonical: "Vahid Mirnezami"
   person: vahid-mirnezami
   variants:

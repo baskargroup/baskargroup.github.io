@@ -1,9 +1,10 @@
 ---
 name: "Mozhgan Hadadi"
 slug: mozhgan-hadadi
-role: phd
-started: "Aug 2022"
-start_sort: "2022-08"
+role: alumni
+alumni_type: phd
+grad_year: 2026
+placement: "Vylor"
 coadvisors: "Adarsh Krishnamurthy"
 photo: /assets/img/people/mozhgan-hadadi.webp
 links:            # TODO(baskar): scholar, github, site
