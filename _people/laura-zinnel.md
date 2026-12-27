@@ -4,8 +4,8 @@ name_variants: ["Laura Elizabeth Zinnel"]
 slug: laura-zinnel
 role: postdoc
 affiliation: "Translational AI Center (TrAC)"
-started: ""            # TODO(baskar): start month
-start_sort: "9999-00"  # no start date yet; sorts last until set
+started: "Jan 2027"
+start_sort: "2027-01"
 coadvisors: "Soumik Sarkar"
 photo: /assets/img/people/laura-zinnel.webp
 links:
