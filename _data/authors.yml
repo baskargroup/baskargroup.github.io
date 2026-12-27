@@ -173,6 +173,11 @@
   person: kunjan-theo-joseph
   variants:
     - "Kunjan Theo Joseph"
+- canonical: "Laura Zinnel"
+  person: laura-zinnel
+  variants:
+    - "Laura Zinnel"
+    - "Laura Elizabeth Zinnel"
 - canonical: "Lucas Mutti"
   person: lucas-mutti
   variants:
@@ -258,10 +263,18 @@
   person: raghu-nandan-pratoori
   variants:
     - "Raghu Nandan Pratoori"
+- canonical: "Raja S N Y Y Kataru"
+  person: raja-s-n-y-y-kataru
+  variants:
+    - "Raja S N Y Y Kataru"
 - canonical: "Ramin Noruzi"
   person: ramin-noruzi
   variants:
     - "Ramin Noruzi"
+- canonical: "Ravi P Singh"
+  person: ravi-p-singh
+  variants:
+    - "Ravi P Singh"
 - canonical: "Ritwesh Kumar"
   person: ritwesh-kumar
   variants:
@@ -344,10 +357,10 @@
   person: travis-ramsey
   variants:
     - "Travis Ramsey"
-- canonical: "Ujwal Srinivas"
-  person: ujwal-srinivas
+- canonical: "Ujwal Srinivasa"
+  person: ujwal-srinivasa
   variants:
-    - "Ujwal Srinivas"
+    - "Ujwal Srinivasa"
 - canonical: "Vahid Mirnezami"
   person: vahid-mirnezami
   variants:

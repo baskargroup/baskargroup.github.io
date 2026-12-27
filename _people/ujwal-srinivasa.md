@@ -1,6 +1,6 @@
 ---
-name: "Ujwal Srinivas"
-slug: ujwal-srinivas
+name: "Ujwal Srinivasa"
+slug: ujwal-srinivasa
 role: staff
 title: "MLOps Engineer"
 affiliation: "Translational AI Center (TrAC)"
