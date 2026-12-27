@@ -1,14 +1,15 @@
 # By-the-numbers strip (PLAN.md Section 9). Figures from the PI's CV and
-# nomination record; center figures are public (AIIRA/TrAC). No fabrication.
+# nomination record; citations and h-index from Google Scholar, 2026-12-27.
+# Center figures are public (AIIRA/TrAC). No fabrication.
 - label: Federal research funding (NSF, USDA, DOE, DARPA)
   value: "$50M+"
 - label: National AI institute directed (AIIRA)
   value: "$20M"
   note: "NSF and USDA-NIFA, since 2021"
 - label: Citations
-  value: "13,000+"
+  value: "16,000+"
 - label: h-index
-  value: "55"
+  value: "59"
 - label: PhD and MS graduates trained
   value: "50+"
 - label: Open tools and datasets released
