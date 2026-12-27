@@ -45,3 +45,9 @@ Also note: `chiteri2022nappn` (NAPPN conf. abstract, already enriched) is the co
 
 Note: a fuller dedup pass over the whole bibliography (fuzzy-title, arXiv-vs-DOI)
 would likely find more; this list is only what enrichment happened to surface.
+
+## Reconciled 2026-12-27
+
+| Keep (published) | Duplicate removed | Paper |
+| --- | --- | --- |
+| `yang2026molgen` (Comput. Materials Science) | `yang2025molgen` (ChemRxiv, "pi-conjugated molecules" title) | MolGen-Transformer |

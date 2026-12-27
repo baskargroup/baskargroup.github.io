@@ -10,6 +10,6 @@ links:
   repo: https://github.com/baskargroup/FloraForge
 image:    # TODO(baskar): assets/img/products/<slug>.webp
 themes: [phenotyping, sciml]
-papers: []
+papers: [hadadi2025floraforge]
 people: [baskar]
 ---

@@ -21,3 +21,15 @@ def test_norm_key_keeps_initial_forms_distinct():
 
 def test_norm_key_strips_accents_and_punctuation():
     assert b.norm_key("José Peña") == "jose pena"
+
+
+def test_status_published_doi_outranks_arxiv_pointer():
+    assert b.classify_status({"doi": "10.1016/j.cma.2026.118931", "eprint": "2512.04434"}) == "published"
+
+
+def test_status_preprints_stay_preprints():
+    assert b.classify_status({"doi": "10.48550/arxiv.2612.13988", "eprint": "2612.13988"}) == "preprint"
+    assert b.classify_status({"doi": "10.26434/chemrxiv.10001690/v1"}) == "preprint"
+    assert b.classify_status({"doi": "10.1002/essoar.10508841.1"}) == "preprint"
+    assert b.classify_status({"eprint": "2607.05421"}) == "preprint"
+    assert b.classify_status({}) == "other"

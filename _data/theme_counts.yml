@@ -1,9 +1,9 @@
-built-env: 12
-cyberag: 85
-design-opt: 26
-energymat: 38
+built-env: 15
+cyberag: 94
+design-opt: 29
+energymat: 44
 hpc: 19
 microfluidics: 26
-numerics: 47
-phenotyping: 80
-sciml: 58
+numerics: 50
+phenotyping: 92
+sciml: 63

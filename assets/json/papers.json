@@ -32,6 +32,93 @@
     "status": "preprint"
   },
   {
+    "bibkey": "ayanlade2026multi",
+    "title": "Multi-Platform Self-Supervised Learning with Crossmodal Pretraining for Crop Trait Estimation from UAV and Satellite Imagery",
+    "authors": [
+      "Timilehin T. Ayanlade",
+      "Anirudha Powadi",
+      "Zaki Jubery",
+      "B. Ganapathysubramanian",
+      "Soumik Sarkar"
+    ],
+    "members": [
+      "anirudha-powadi",
+      "baskar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "Plant Phenomics",
+    "doi": "10.1016/j.plaphe.2026.100312",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We train one image model on paired drone and satellite views of maize plots so that each platform learns from the other. The shared model improves crop trait and yield estimates, including at field sites it has not seen.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "ayanlade2026transformer",
+    "title": "Transformer model to determine spatio-temporal relationships of variables, and interpretability for soybean seed yield, oil, and protein prediction",
+    "authors": [
+      "Timilehin T. Ayanlade",
+      "Liza Van der Laan",
+      "Qisai Liu",
+      "Tryambak Gangopadhyay",
+      "Johnathon M. Shook",
+      "Arti Singh",
+      "B. Ganapathysubramanian",
+      "Soumik Sarkar",
+      "Asheesh Kumar Singh"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Artificial Intelligence",
+    "doi": "10.3389/frai.2026.1750108",
+    "url": "",
+    "themes": [
+      "cyberag"
+    ],
+    "summary": "We train a transformer model on 30 years of soybean trials across North America to predict seed yield, oil, and protein from weather, genetics, and location. The model also shows which weather factors and growth periods matter most.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "baishnab2026materials",
+    "title": "Materials-Microstructure-Performance Mapping in Organic Photovoltaics",
+    "authors": [
+      "Nirmal Baishnab",
+      "Ankush Mishra",
+      "Hao Liu",
+      "Enrique Daniel Gomez",
+      "Olga Wodo",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "ankush-mishra",
+      "baskar",
+      "nirmal-baishnab",
+      "olga-wodo"
+    ],
+    "year": 2026,
+    "venue": "ChemRxiv",
+    "doi": "10.26434/chemrxiv.10001690/v1",
+    "url": "",
+    "themes": [
+      "energymat",
+      "sciml"
+    ],
+    "summary": "We build a fast model that predicts the current from an organic solar cell using both its material properties and its internal structure. It shows whether a given design gains more from a better material or from better processing.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
     "bibkey": "baishnab2026microstructure",
     "title": "Microstructure inference of organic thin films via light modulated photocurrent characterization",
     "authors": [
@@ -53,6 +140,180 @@
     "selected": false,
     "preview": "",
     "status": "published"
+  },
+  {
+    "bibkey": "boddepalli2025ai",
+    "title": "Image-based high-throughput phenotyping enables genetic analyses of pod morphological traits in mungbean (Vigna radiata (L.) R. Wilczek)",
+    "authors": [
+      "Venkata Naresh Boddepalli",
+      "Zaki Jubery",
+      "Steven B. Cannon",
+      "Somak Dutta",
+      "B. Ganapathysubramanian",
+      "Arti Singh"
+    ],
+    "members": [
+      "baskar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "G3 Genes Genomes Genetics",
+    "doi": "10.1093/g3journal/jkag106",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We use AI image analysis to measure mungbean pod traits across hundreds of varieties and map the genetics behind them, supporting breeding for plant-based protein.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "boddepalli2026integrative",
+    "title": "Integrative genomics and zero‐shot deep learning–based phenotyping reveal the genetic architecture of seed traits in mungbean (Vigna radiata L.)",
+    "authors": [
+      "Venkata Naresh Boddepalli",
+      "Zaki Jubery",
+      "Steven B. Cannon",
+      "Andrew D Farmer",
+      "Somak Dutta",
+      "B. Ganapathysubramanian",
+      "Arti Singh"
+    ],
+    "members": [
+      "baskar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "The Plant Genome",
+    "doi": "10.1002/tpg2.70294",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We measure mungbean seed size and shape from images without task-specific training, then map the genetic regions behind these traits. The results help breeders select for larger and heavier seeds.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "chabinyc2026hesperus",
+    "title": "Hesperus is Phosphorus: Identifiers of Organic Electronic Materials for Humans and Artificial Intelligence Tools",
+    "authors": [
+      "Michael L. Chabinyc",
+      "Anush Singhal",
+      "B. Ganapathysubramanian",
+      "Chad M. Risko",
+      "Olga Wodo",
+      "Christine Keiko Luscombe"
+    ],
+    "members": [
+      "baskar",
+      "olga-wodo"
+    ],
+    "year": 2026,
+    "venue": "Chemistry of Materials",
+    "doi": "10.1021/acs.chemmater.6c02884",
+    "url": "",
+    "themes": [],
+    "summary": "",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "das2026cropcode",
+    "title": "CropCode: Inverse Procedural Modeling of Occluded Row Crop Geometry from Sparse Multimodal Field Observations",
+    "authors": [
+      "Alloy Das",
+      "Yongyun Song",
+      "Jorge Vazquez",
+      "Zaki Jubery",
+      "Antriksh Srivastava",
+      "Muhammad Arbab Arshad",
+      "Adarsh Krishnamurthy",
+      "Soumik Sarkar",
+      "Bedřich Beneš",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "antriksh-srivastava",
+      "baskar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2612.13988",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We recover complete, editable 3D models of maize and sorghum plants from a single photo, a depth map, or a partial scan, even when neighboring plants block the view.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "fair2026automated",
+    "title": "Automated TEM Reveals Intercrystalline Correlations of Conjugated Polymers",
+    "authors": [
+      "Ryan A. Fair",
+      "Dhruv Gamdha",
+      "Joshua T. Del Mundo",
+      "Abigail M. Fenton",
+      "Agatha O’Connell",
+      "Karen C. Bustillo",
+      "Esther W. Gomez",
+      "Andrew M. Minor",
+      "B. Ganapathysubramanian",
+      "Enrique Daniel Gomez"
+    ],
+    "members": [
+      "baskar",
+      "dhruv-gamdha"
+    ],
+    "year": 2026,
+    "venue": "Macromolecules",
+    "doi": "10.1021/acs.macromol.5c02888",
+    "url": "",
+    "themes": [
+      "energymat"
+    ],
+    "summary": "We automate the collection and analysis of hundreds of high-resolution electron microscope images of a conducting polymer. The images show how neighboring crystals line up with each other.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "gamdha2026semi",
+    "title": "Semi-automated reconstruction of indoor geometry from 360-degree video for CFD-based airflow analysis in classrooms",
+    "authors": [
+      "Dhruv Gamdha",
+      "James Afful",
+      "Shambhavi Joshi",
+      "Ulrike Passe",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "dhruv-gamdha",
+      "james-afful"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2609.23425",
+    "url": "",
+    "themes": [
+      "built-env"
+    ],
+    "summary": "We turn a single 360-degree video of a room into editable 3D geometry that is ready for airflow simulation. We apply the workflow to classrooms and a lecture hall to study ventilation.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
   },
   {
     "bibkey": "ghasemi2026cryogenic",
@@ -90,6 +351,151 @@
     "status": "published"
   },
   {
+    "bibkey": "hadadi2025floraforge",
+    "title": "FloraForge: Procedural generation of editable and analysis-ready 3D plant geometric models using LLM-assisted template design",
+    "authors": [
+      "Mozhgan Hadadi",
+      "Zaki Jubery",
+      "Patrick S. Schnable",
+      "Arti Singh",
+      "Bedřich Beneš",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "mozhgan-hadadi",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "Smart Agricultural Technology",
+    "doi": "10.1016/j.atech.2026.102316",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "sciml"
+    ],
+    "summary": "We introduce FloraForge, which uses a language model to generate editable, analysis-ready 3D plant models from natural language, avoiding the heavy training data and expertise other methods need.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "hadadi2026vision",
+    "title": "A Vision-Language Model (VLM)-based Pipeline for End-to-End Procedural Modeling of Field-Grown Maize from Point Clouds",
+    "authors": [
+      "Mozhgan Hadadi",
+      "Zaki Jubery",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "mozhgan-hadadi",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2610.03468",
+    "url": "",
+    "themes": [
+      "phenotyping"
+    ],
+    "summary": "We use a vision-language model to trace leaves in 3D scans of field-grown maize and convert each scan into an editable plant model, with no manual tuning or species-specific training data.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "joshi20263d",
+    "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging",
+    "authors": [
+      "Shambhavi Joshi",
+      "Ashlyn M. Rairdin",
+      "Elizabeth Tranel",
+      "Zaki Jubery",
+      "Soumik Sarkar",
+      "Asheesh K. Singh",
+      "Arti Singh",
+      "B. Ganapathysubramanian",
+      "Adarsh Krishnamurthy"
+    ],
+    "members": [
+      "baskar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2612.02831",
+    "url": "",
+    "themes": [
+      "phenotyping"
+    ],
+    "summary": "We compare smartphone, drone, and ground robot imaging for building 3D models of soybean and mungbean plants in the field. Sharp-looking images turn out to be a poor guide to accurate plant measurements.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "joshi2026neural",
+    "title": "Neural 3D reconstruction and immersive VR visualization of row crops across phenological growth stages",
+    "authors": [
+      "Shambhavi Joshi",
+      "Juan Ignacio Di Salvo",
+      "Yanben Shen",
+      "Mozhgan Hadadi",
+      "Venkata Naresh Boddepalli",
+      "Zaki Jubery",
+      "Soumik Sarkar",
+      "Arti Singh",
+      "B. Ganapathysubramanian",
+      "Asheesh Kumar Singh",
+      "Adarsh Krishnamurthy"
+    ],
+    "members": [
+      "baskar",
+      "mozhgan-hadadi",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "Smart Agricultural Technology",
+    "doi": "10.1016/j.atech.2026.102024",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We reconstruct several crops in 3D across their growth stages and place them in a virtual reality greenhouse, where researchers and students can walk around and inspect the plants.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "karki2026genie",
+    "title": "GENIE: Gram-Eigenmode INR Editing with Closed-Form Geometry Updates",
+    "authors": [
+      "Samundra Karki",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "samundra-karki"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2603.29860",
+    "url": "",
+    "themes": [
+      "sciml",
+      "numerics"
+    ],
+    "summary": "We show how to edit a 3D shape stored in a neural network with a single direct calculation and no retraining, and we characterize which edits are possible.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
     "bibkey": "karki2026neural",
     "title": "Neural Geometry for PDEs: Regularity, Stability, and Convergence Guarantees",
     "authors": [
@@ -113,6 +519,93 @@
     "selected": false,
     "preview": "",
     "status": "preprint"
+  },
+  {
+    "bibkey": "karki2026sparse",
+    "title": "From Sparse AFM Observations to Probabilistic Macroscale Mechanics: A Generative-Physics Framework for Plant Cell Walls",
+    "authors": [
+      "Samundra Karki",
+      "Angona Biswas",
+      "Nabila Masud",
+      "Mohammad Hasibul Hasan Hasib",
+      "Anwesha Sarkar",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "samundra-karki"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2610.06436",
+    "url": "",
+    "themes": [
+      "sciml",
+      "numerics"
+    ],
+    "summary": "We combine generative AI with physics simulation to estimate the stiffness of cotton fiber cell walls from only a few microscope scans, including how much that stiffness varies.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "khara2026helmholtz",
+    "title": "A Helmholtz–Leray projection method with variational multiscale stabilization for the Navier–Stokes equations",
+    "authors": [
+      "Biswajit Khara",
+      "Suresh Murugaiyan",
+      "Makrand Khanwale",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "biswajit-khara",
+      "makrand-khanwale",
+      "suresh-murugaiyan"
+    ],
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "doi": "10.1016/j.cma.2026.119632",
+    "url": "",
+    "themes": [
+      "numerics"
+    ],
+    "summary": "We develop a faster method for simulating incompressible fluid flow that splits one large coupled problem into three simpler steps while keeping the solution stable and accurate.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "khosravi2024aggym",
+    "title": "AgGym: An agricultural biotic stress simulation environment for ultra-precision management planning",
+    "authors": [
+      "Mahsa Khosravi",
+      "Matthew E. Carroll",
+      "Kai Liang Tan",
+      "Liza Van der Laan",
+      "Joscif G Raigne",
+      "Daren S. Mueller",
+      "Arti Singh",
+      "Aditya Balu",
+      "B. Ganapathysubramanian",
+      "Asheesh Kumar Singh",
+      "Soumik Sarkar"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "Computers and Electronics in Agriculture",
+    "doi": "10.1016/j.compag.2026.111479",
+    "url": "",
+    "themes": [
+      "cyberag",
+      "design-opt"
+    ],
+    "summary": "We build AgGym, a simulation environment for crop biotic stress that lets managers plan ultra-precise, targeted use of fungicides, insecticides, and herbicides.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
   },
   {
     "bibkey": "kimara2026maizefield",
@@ -149,11 +642,11 @@
   },
   {
     "bibkey": "ku2026hs",
-    "title": "HS-3D-NeRF: 3D Surface and Hyperspectral Reconstruction From Stationary Hyperspectral Images Using Multi-Channel NeRFs",
+    "title": "HSI-SC-NeRF: NeRF-based hyperspectral 3D reconstruction using a stationary camera for agricultural applications",
     "authors": [
       "Kibona Ku",
       "Zaki Jubery",
-      "Krishnamurthy, Adarsh",
+      "Adarsh Krishnamurthy",
       "B. Ganapathysubramanian"
     ],
     "members": [
@@ -162,8 +655,8 @@
       "zaki-jubery"
     ],
     "year": 2026,
-    "venue": "Open MIND",
-    "doi": "10.48550/arxiv.2602.16950",
+    "venue": "Frontiers in Plant Science",
+    "doi": "10.3389/fpls.2026.1960204",
     "url": "",
     "themes": [
       "phenotyping"
@@ -171,11 +664,68 @@
     "summary": "We reconstruct produce and plants in 3D and across the full color spectrum from a fixed hyperspectral camera and a rotating sample, giving high-throughput measurements of quality and traits without moving the camera.",
     "selected": false,
     "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "kumar2026automated",
+    "title": "Automated Maize Ear Phenotyping Using 3D Reconstructions",
+    "authors": [
+      "Ritwesh Kumar",
+      "Som Tripathi",
+      "Peja Matthews",
+      "Srikar Reddy",
+      "Zaki Jubery",
+      "Patrick S. Schnable",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "ritwesh-kumar",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2609.01921",
+    "url": "",
+    "themes": [
+      "phenotyping"
+    ],
+    "summary": "We build an automated pipeline that counts kernels and kernel rows on maize ears from 3D scans made with ordinary video, replacing slow manual measurement in breeding programs.",
+    "selected": false,
+    "preview": "",
     "status": "preprint"
   },
   {
+    "bibkey": "mishra2026inspeclearn4sdl",
+    "title": "InSpecLearn4SDL: interpretable spectral features predict conductivity in self-driving doped conjugated polymer labs",
+    "authors": [
+      "Ankush Mishra",
+      "Jacob P. Mauthe",
+      "Nicholas Luke",
+      "Aram Amassian",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "ankush-mishra",
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "Digital Discovery",
+    "doi": "10.1039/d5dd00479a",
+    "url": "",
+    "themes": [
+      "energymat",
+      "sciml"
+    ],
+    "summary": "We predict how well a doped polymer conducts electricity from a quick optical measurement, which reduces the number of slow conductivity tests an automated lab needs to run.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
     "bibkey": "moola2026procedural",
-    "title": "Procedural Volumetric Modeling of Plant Branching Structures for Finite Element Analysis",
+    "title": "Procedural volumetric modeling of plant branching structures for finite element analysis",
     "authors": [
       "Ajith Moola",
       "Prashant Kumar Gupta",
@@ -187,8 +737,8 @@
       "prashant-kumar-gupta"
     ],
     "year": 2026,
-    "venue": "arXiv (Cornell University)",
-    "doi": "",
+    "venue": "Computer Aided Geometric Design",
+    "doi": "10.1016/j.cagd.2026.102636",
     "url": "",
     "themes": [
       "phenotyping",
@@ -197,7 +747,7 @@
     "summary": "We generate detailed 3D models of plant branching that are ready for engineering simulation, providing the geometry needed to study water and nutrient transport, light capture, and structural loads.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "muralidharan2026high",
@@ -226,7 +776,7 @@
   },
   {
     "bibkey": "murugaiyan2026neural",
-    "title": "Neural-Network-based Viscosity Closure for Non-Newtonian Multiphase Flows",
+    "title": "Neural-network-based viscosity closure for non-Newtonian multiphase flows",
     "authors": [
       "Suresh Murugaiyan",
       "Claire L. Nelson",
@@ -236,7 +786,7 @@
       "Abraham Wiletsky",
       "Kaitlyn W. Dilley",
       "Patrick Babb",
-      "Andrew Rhode",
+      "Andrew R. Rhode",
       "Christopher M. Bates",
       "Angela A. Pitenis",
       "Michael L. Chabinyc",
@@ -250,14 +800,117 @@
       "suresh-murugaiyan"
     ],
     "year": 2026,
-    "venue": "Iowa State University Digital Repository (Iowa State University)",
-    "doi": "10.48550/arxiv.2605.30659",
+    "venue": "Transport Phenomena",
+    "doi": "10.1515/tp-2026-0105",
     "url": "",
     "themes": [
       "sciml",
       "microfluidics"
     ],
     "summary": "We train a neural network to represent the complex viscosity of printing materials, so simulations of non-Newtonian multiphase flows can handle new materials without hand-tuning a rheology model.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "pratoori2026phase",
+    "title": "A phase-field framework for degradation and mechanics of porous biodegradable scaffolds",
+    "authors": [
+      "Raghu Nandan Pratoori",
+      "Ranabir Saha",
+      "B. Ganapathysubramanian",
+      "Abhay B. Ramachandra"
+    ],
+    "members": [
+      "baskar",
+      "raghu-nandan-pratoori"
+    ],
+    "year": 2026,
+    "venue": "Computational Materials Science",
+    "doi": "10.1016/j.commatsci.2026.115129",
+    "url": "",
+    "themes": [],
+    "summary": "",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "rabeh2025predicting",
+    "title": "Predicting time-dependent flow over complex geometries using operator networks",
+    "authors": [
+      "Ali Rabeh",
+      "Suresh Murugaiyan",
+      "Adarsh Krishnamurthy",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "ali-rabeh",
+      "baskar",
+      "suresh-murugaiyan"
+    ],
+    "year": 2026,
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "doi": "10.1016/j.cma.2026.118931",
+    "url": "",
+    "themes": [
+      "sciml",
+      "numerics"
+    ],
+    "summary": "We present a geometry-aware operator network that predicts unsteady flow over complex shapes from a signed distance field and flow history, generalizing across geometries.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "raigne2026soybean",
+    "title": "Soybean variety development using aerial imagery and machine learning enabled phenomic‐assisted selection",
+    "authors": [
+      "Joscif G Raigne",
+      "Somak Dutta",
+      "Arti Singh",
+      "Soumik Sarkar",
+      "B. Ganapathysubramanian",
+      "Asheesh Kumar Singh"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "Crop Science",
+    "doi": "10.1002/csc2.70341",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We use drone images of 54,000 soybean breeding plots over three years to predict seed yield and help breeders decide which lines to advance.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "raigne2026soybeanb",
+    "title": "Soybean variety development using high-resolution satellite imagery and machine learning enabled phenomic-assisted selection",
+    "authors": [
+      "Joscif G Raigne",
+      "Arti Singh",
+      "Soumik Sarkar",
+      "B. Ganapathysubramanian",
+      "Asheesh K. Singh"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "ESS Open Archive",
+    "doi": "10.22541/essoar.15007531/v1",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We test whether high-resolution satellite images can predict soybean yield in small breeding plots. The predictions agree moderately to strongly with breeder choices, which supports satellite-based selection at scale.",
     "selected": false,
     "preview": "",
     "status": "preprint"
@@ -319,6 +972,68 @@
     "status": "preprint"
   },
   {
+    "bibkey": "saadati2026three",
+    "title": "Three-dimensional morphology–performance mapping for organic solar cells: A data-driven framework",
+    "authors": [
+      "Marjan Saadati",
+      "Ankush Mishra",
+      "Nirmal Baishnab",
+      "Olga Wodo",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "ankush-mishra",
+      "baskar",
+      "marjan-saadati",
+      "nirmal-baishnab",
+      "olga-wodo"
+    ],
+    "year": 2026,
+    "venue": "Journal of Materials Research",
+    "doi": "10.1557/s43578-026-01823-8",
+    "url": "",
+    "themes": [
+      "energymat",
+      "sciml"
+    ],
+    "summary": "We select a small, representative set of 3D solar cell structures to simulate, then identify the few structural features that best predict device performance.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "salvo2026phenological",
+    "title": "Phenological growth stages of Finger millet (Eleusine coracana (L.)) using 3-D phenotyping with relevance to breeding applications",
+    "authors": [
+      "Juan Ignacio Di Salvo",
+      "Shambhavi Joshi",
+      "Mozhgan Hadadi",
+      "Zaki Jubery",
+      "Soumik Sarkar",
+      "Arti Singh",
+      "B. Ganapathysubramanian",
+      "Sotirios V. Archontoulis",
+      "Adarsh Krishnamurthy",
+      "Asheesh Kumar Singh"
+    ],
+    "members": [
+      "baskar",
+      "mozhgan-hadadi",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "Frontiers in Plant Science",
+    "doi": "10.3389/fpls.2026.1747707",
+    "url": "",
+    "themes": [
+      "phenotyping"
+    ],
+    "summary": "We define a standard growth stage scale for finger millet, a hardy cereal that tolerates dry and salty conditions, and pair each stage with 3D plant reconstructions for breeders and students.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
     "bibkey": "saurabh2026field",
     "title": "Field conserving adaptive mesh refinement (AMR) scheme on massively parallel adaptive octree meshes",
     "authors": [
@@ -347,6 +1062,97 @@
     "status": "preprint"
   },
   {
+    "bibkey": "sheeder2026generative",
+    "title": "Generative AI for parametric steady flow with heat transfer in complex geometries",
+    "authors": [
+      "Colin Sheeder",
+      "Md. Araful Hoque",
+      "Ali Rabeh",
+      "Xu Han",
+      "Guanzhou Wei",
+      "Ping He",
+      "B. Ganapathysubramanian",
+      "Han Gao"
+    ],
+    "members": [
+      "ali-rabeh",
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "Engineering With Computers",
+    "doi": "10.1007/s00366-026-02475-2",
+    "url": "",
+    "themes": [],
+    "summary": "",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "shen2025weednet",
+    "title": "WeedNet: a foundation model-based global-to-local AI approach for weed species identification and classification",
+    "authors": [
+      "Yanben Shen",
+      "Timilehin T. Ayanlade",
+      "Venkata Naresh Boddepalli",
+      "Mojdeh Saadati",
+      "Ashlyn M. Rairdin",
+      "Zi K. Deng",
+      "Muhammad Arbab Arshad",
+      "Shivani Chiranjeevi",
+      "Aditya Balu",
+      "Daren S. Mueller",
+      "Asheesh K. Singh",
+      "Wesley Jay Everman",
+      "Nirav C. Merchant",
+      "B. Ganapathysubramanian",
+      "Meaghan J. B. Anderson",
+      "Soumik Sarkar",
+      "Arti Singh"
+    ],
+    "members": [
+      "baskar",
+      "mojdeh-saadati",
+      "shivani-chiranjeevi"
+    ],
+    "year": 2026,
+    "venue": "Nature Communications",
+    "doi": "10.1038/s41467-026-78044-4",
+    "url": "",
+    "themes": [
+      "cyberag",
+      "phenotyping"
+    ],
+    "summary": "We build WeedNet, a foundation-model approach that identifies weed species from images. A global model covers a wide range of species, and local fine-tuning adapts it to the weeds of a region.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "singh2026municipal",
+    "title": "Municipal Housing Condition Assessment Automation Using Deep Learning",
+    "authors": [
+      "Anneka Singh",
+      "Aditya Balu",
+      "Anuprit Minhas",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "ACM SIGSPATIAL International Workshop on Advances in Urban-AI (UrbanAI)",
+    "doi": "10.1145/3849742.3856087",
+    "url": "",
+    "themes": [
+      "built-env"
+    ],
+    "summary": "We use street-level photos and deep learning to detect exterior features of houses and give each house a first-pass condition rating, supporting city surveys that now take months of staff time.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
     "bibkey": "tian2026data",
     "title": "Data-driven optimal control with neural network modeling of gradient flows",
     "authors": [
@@ -365,31 +1171,31 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "waite2026ai",
-    "title": "AI-integrated models for assessing agricultural resilience",
+    "title": "A framework for AI-integrated models to assess agricultural resilience",
     "authors": [
       "Joshua R. Waite",
       "Dana Golden",
       "Brett Indelicato",
       "Kevin Camp",
       "Mojdeh Saadati",
-      "S Regan",
-      "Patrick Schnable",
+      "Shannon K. Regan",
+      "Patrick S. Schnable",
       "B. Ganapathysubramanian",
-      "Carlos Messina",
+      "Carlos D. Messina",
       "Suzanne Thornsbury",
-      "S Sarkar"
+      "Soumik Sarkar"
     ],
     "members": [
       "baskar",
       "mojdeh-saadati"
     ],
     "year": 2026,
-    "venue": "arXiv (Cornell University)",
-    "doi": "10.48550/arxiv.2607.07759",
+    "venue": "Frontiers in Sustainable Food Systems",
+    "doi": "10.3389/fsufs.2026.1924646",
     "url": "",
     "themes": [
       "cyberag",
@@ -398,7 +1204,32 @@
     "summary": "We build an AI tool that links economic and crop models so policy makers and markets can ask how shocks ripple through agricultural supply chains.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
+  },
+  {
+    "bibkey": "wong2026machine",
+    "title": "Machine Learning Driven Analysis Yields Insight into the Processing Robustness of Organic Photovoltaics",
+    "authors": [
+      "Stephen Wong",
+      "Ankush Mishra",
+      "B. Ganapathysubramanian",
+      "Enrique Daniel Gomez"
+    ],
+    "members": [
+      "ankush-mishra",
+      "baskar"
+    ],
+    "year": 2026,
+    "venue": "ACS Macro Letters",
+    "doi": "10.1021/acsmacrolett.6c00284",
+    "url": "",
+    "themes": [
+      "energymat"
+    ],
+    "summary": "We combine planned experiments with machine learning to find processing conditions where organic solar cells perform well even when manufacturing conditions drift.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
   },
   {
     "bibkey": "yang2026molgen",
@@ -419,9 +1250,126 @@
     "venue": "Computational Materials Science",
     "doi": "10.1016/j.commatsci.2026.114549",
     "url": "",
-    "themes": [],
-    "summary": "",
+    "themes": [
+      "energymat",
+      "sciml"
+    ],
+    "summary": "We build a molecular language model that generates and explores new pi-conjugated molecules, widening the space of candidate materials for organic electronics.",
     "selected": true,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "young2026ai",
+    "title": "AI-enabled Low-Cost 3D Maize Ear Morphometry Platform at Breeding Scale",
+    "authors": [
+      "Therin Young",
+      "Elijah Rodriguez",
+      "Lisa Coffey",
+      "Zaki Jubery",
+      "Adarsh Krishnamurthy",
+      "Patrick S. Schnable",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "therin-young",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2608.30161",
+    "url": "",
+    "themes": [
+      "phenotyping"
+    ],
+    "summary": "We build a low-cost imaging station that turns a 20-second video of a maize ear into an accurate 3D model, which makes shape measurements practical for large breeding programs.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "zaremehrjerdi2025maizeear",
+    "title": "MaizeEar‐SAM: Zero‐shot maize ear phenotyping",
+    "authors": [
+      "Hossein Zaremehrjerdi",
+      "Lisa Coffey",
+      "Zaki Jubery",
+      "Huyu Liu",
+      "Jonathan D. Turkus",
+      "Kyle Linders",
+      "James C. Schnable",
+      "Patrick S. Schnable",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "hossein-zaremehrjerdi",
+      "zaki-jubery"
+    ],
+    "year": 2026,
+    "venue": "The Plant Phenome Journal",
+    "doi": "10.1002/ppj2.70102",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "cyberag"
+    ],
+    "summary": "We use a zero-shot segmentation model to measure maize ear yield traits from images without task-specific training, supporting genetics research and breeding.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
+    "bibkey": "zaremehrjerdi2026auditable",
+    "title": "Auditable vision language model consensus for citywide property condition monitoring",
+    "authors": [
+      "Hossein Zaremehrjerdi",
+      "Aditya Balu",
+      "Anuprit Minhas",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "hossein-zaremehrjerdi"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2612.19513",
+    "url": "",
+    "themes": [
+      "built-env"
+    ],
+    "summary": "With the City of Des Moines, we use three AI models to rate the condition of homes from street-level images and send disagreements to city staff for review. Every rating comes with visible evidence that staff can check.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
+    "bibkey": "adve2025advancing",
+    "title": "Advancing AI in Agriculture through Large-Scale Collaborative Research",
+    "authors": [
+      "Vikram S. Adve",
+      "Steve Brown",
+      "Alan Fern",
+      "B. Ganapathysubramanian",
+      "Ananth Kalyanaraman",
+      "Shashi Shekhar",
+      "Ilias Tagkopoulos",
+      "Jessica M. Wedow"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2025,
+    "venue": "Communications of the ACM",
+    "doi": "10.1145/3760437",
+    "url": "",
+    "themes": [
+      "cyberag"
+    ],
+    "summary": "We describe how five national AI institutes focused on agriculture work together on new AI tools, workforce training, and outreach for farming and food systems.",
+    "selected": false,
     "preview": "",
     "status": "published"
   },
@@ -456,7 +1404,7 @@
     "summary": "We create a benchmark, AgEval, that measures how well vision-language models handle specialized plant-stress tasks, guiding their use in agriculture where labeled data is limited.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "baishnab20253d",
@@ -484,7 +1432,7 @@
     "summary": "We use a conditional diffusion model to generate 3D multiphase material microstructures on demand with targeted properties, speeding up the design of advanced materials.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "barman2025accelerating",
@@ -511,33 +1459,6 @@
     "selected": false,
     "preview": "",
     "status": "published"
-  },
-  {
-    "bibkey": "boddepalli2025ai",
-    "title": "AI-assisted Image-Based Phenotyping Reveals Genetic Architecture of Pod Traits in Mungbean ( <i>Vigna radiata</i> L.)",
-    "authors": [
-      "Venkata Naresh Boddepalli",
-      "Zaki Jubery",
-      "Somak Dutta",
-      "B. Ganapathysubramanian",
-      "Arti Singh"
-    ],
-    "members": [
-      "baskar",
-      "zaki-jubery"
-    ],
-    "year": 2025,
-    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-    "doi": "10.1101/2025.11.06.687031",
-    "url": "",
-    "themes": [
-      "phenotyping",
-      "cyberag"
-    ],
-    "summary": "We use AI image analysis to measure mungbean pod traits across hundreds of varieties and map the genetics behind them, supporting breeding for plant-based protein.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
   },
   {
     "bibkey": "carroll2025time",
@@ -662,7 +1583,7 @@
     "summary": "We estimate soybean seed yield by counting seeds in video from a ground robot using computer vision, a faster and cheaper alternative to traditional yield measurement.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "gamdha2025gratev2",
@@ -689,7 +1610,7 @@
     "summary": "We build a near real-time pipeline that extracts structural measurements from high-resolution electron microscopy of polymers, auto-tuning itself and signaling when enough data has been collected.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "gamdha2025high",
@@ -713,7 +1634,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ganapathysubramanian2025digital",
@@ -767,36 +1688,6 @@
     "status": "published"
   },
   {
-    "bibkey": "hadadi2025floraforge",
-    "title": "FloraForge: LLM-Assisted Procedural Generation of Editable and Analysis-Ready 3D Plant Geometric Models For Agricultural Applications",
-    "authors": [
-      "Mozhgan Hadadi",
-      "Zaki Jubery",
-      "Patrick S. Schnable",
-      "Arti Singh",
-      "Bedřich Beneš",
-      "Adarsh Krishnamurthy",
-      "B. Ganapathysubramanian"
-    ],
-    "members": [
-      "baskar",
-      "mozhgan-hadadi",
-      "zaki-jubery"
-    ],
-    "year": 2025,
-    "venue": "arXiv (Cornell University)",
-    "doi": "10.48550/arxiv.2512.11925",
-    "url": "",
-    "themes": [
-      "phenotyping",
-      "sciml"
-    ],
-    "summary": "We introduce FloraForge, which uses a language model to generate editable, analysis-ready 3D plant models from natural language, avoiding the heavy training data and expertise other methods need.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
-  },
-  {
     "bibkey": "hadadi2025procedural",
     "title": "Procedural generation of 3D maize plant architecture from LiDAR data",
     "authors": [
@@ -825,7 +1716,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "jones2025assessing",
@@ -884,7 +1775,7 @@
     "summary": "We simulate fluid flow around complicated shapes by representing the geometry with a neural network instead of a traditional mesh. This makes direct simulation practical for objects that are hard to mesh.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "karki2025mechanics",
@@ -907,7 +1798,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "karki2025mesh",
@@ -986,7 +1877,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "khara2025space",
@@ -1012,7 +1903,37 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
+  },
+  {
+    "bibkey": "khosravi2025optimizing",
+    "title": "Optimizing navigation and chemical application in precision agriculture with deep reinforcement learning and conditional action tree",
+    "authors": [
+      "Mahsa Khosravi",
+      "Zhanhong Jiang",
+      "Joshua R. Waite",
+      "Sarah E. Jones",
+      "Hernan Torres Pacin",
+      "Arti Singh",
+      "B. Ganapathysubramanian",
+      "Asheesh Kumar Singh",
+      "Soumik Sarkar"
+    ],
+    "members": [
+      "baskar"
+    ],
+    "year": 2025,
+    "venue": "Smart Agricultural Technology",
+    "doi": "10.1016/j.atech.2025.101194",
+    "url": "",
+    "themes": [
+      "cyberag",
+      "design-opt"
+    ],
+    "summary": "We train a robot planner that decides where to go and where to spray in a field. In simulation it protects yield with less chemical use and limited battery power.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
   },
   {
     "bibkey": "kim2025soybean",
@@ -1044,7 +1965,7 @@
     "summary": "We predict soybean days to maturity from drone image time series using two-dimensional contour plots, giving breeders an automated alternative to visual maturity ratings.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ku2025sc",
@@ -1073,7 +1994,7 @@
     "summary": "We reconstruct 3D plant point clouds from a single fixed camera and a rotating sample, making high-throughput phenotyping practical where moving cameras are not.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "laan2025genomic",
@@ -1306,34 +2227,7 @@
     "summary": "We benchmark scientific machine learning methods for predicting flow around complex geometries, moving the field beyond the simple shapes most studies rely on.",
     "selected": true,
     "preview": "",
-    "status": "preprint"
-  },
-  {
-    "bibkey": "rabeh2025predicting",
-    "title": "Predicting Time-Dependent Flow Over Complex Geometries Using Operator Networks",
-    "authors": [
-      "Ali Rabeh",
-      "Suresh Murugaiyan",
-      "Adarsh Krishnamurthy",
-      "B. Ganapathysubramanian"
-    ],
-    "members": [
-      "ali-rabeh",
-      "baskar",
-      "suresh-murugaiyan"
-    ],
-    "year": 2025,
-    "venue": "arXiv (Cornell University)",
-    "doi": "10.48550/arxiv.2512.04434",
-    "url": "",
-    "themes": [
-      "sciml",
-      "numerics"
-    ],
-    "summary": "We present a geometry-aware operator network that predicts unsteady flow over complex shapes from a signed distance field and flow history, generalizing across geometries.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "saleem2025accessing",
@@ -1395,6 +2289,36 @@
     "status": "preprint"
   },
   {
+    "bibkey": "saleem2025smart",
+    "title": "Towards smart canopies: Algorithmic design of maize canopy architectures that maximize light use efficiency",
+    "authors": [
+      "Nasla Saleem",
+      "Zaki Jubery",
+      "Yan Zhou",
+      "Yawei Li",
+      "Adarsh Krishnamurthy",
+      "Patrick S. Schnable",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "baskar",
+      "nasla-saleem",
+      "zaki-jubery"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2512.06064",
+    "url": "",
+    "themes": [
+      "phenotyping",
+      "design-opt"
+    ],
+    "summary": "We use simulation and evolutionary search to design maize plants whose leaf arrangement captures more sunlight in dense plantings, giving breeders concrete targets.",
+    "selected": false,
+    "preview": "",
+    "status": "preprint"
+  },
+  {
     "bibkey": "scovazzi2025preface",
     "title": "Preface",
     "authors": [
@@ -1447,44 +2371,6 @@
     "selected": false,
     "preview": "",
     "status": "published"
-  },
-  {
-    "bibkey": "shen2025weednet",
-    "title": "WeedNet: A Foundation Model-Based Global-to-Local AI Approach for Real-Time Weed Species Identification and Classification",
-    "authors": [
-      "Yanben Shen",
-      "Timilehin T. Ayanlade",
-      "Venkata Naresh Boddepalli",
-      "Mojdeh Saadati",
-      "Ashlyn Rairdin",
-      "Zi Kang Deng",
-      "Muhammad Arshad",
-      "Aditya Balu",
-      "D. H. Mueller",
-      "Asheesh K. Singh",
-      "Wesley J. Everman",
-      "Nirav Merchant",
-      "B. Ganapathysubramanian",
-      "Meaghan Anderson",
-      "Soumik Sarkar",
-      "Arti Singh"
-    ],
-    "members": [
-      "baskar",
-      "mojdeh-saadati"
-    ],
-    "year": 2025,
-    "venue": "Research Square",
-    "doi": "10.21203/rs.3.rs-7435620/v1",
-    "url": "",
-    "themes": [
-      "cyberag",
-      "phenotyping"
-    ],
-    "summary": "We build WeedNet, a foundation-model approach that identifies weed species from images in real time, combining global and local recognition to support weed management.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
   },
   {
     "bibkey": "shrestha2025plot",
@@ -1568,6 +2454,43 @@
     "status": "published"
   },
   {
+    "bibkey": "tali2025sears",
+    "title": "SEARS: a lightweight FAIR platform for multi-lab materials experiments and closed-loop optimization",
+    "authors": [
+      "Ronak Tali",
+      "Ankush Mishra",
+      "Devesh Lohia",
+      "Jacob P. Mauthe",
+      "Justin Scott Neu",
+      "Sung-Joo Kwon",
+      "Yusuf Afolabi Olanrewaju",
+      "Aditya Balu",
+      "Goce Trajcevski",
+      "Franky F. So",
+      "Wei You",
+      "Aram Amassian",
+      "B. Ganapathysubramanian"
+    ],
+    "members": [
+      "ankush-mishra",
+      "baskar",
+      "devesh-lohia",
+      "ronak-tali"
+    ],
+    "year": 2025,
+    "venue": "Digital Discovery",
+    "doi": "10.1039/d5dd00175g",
+    "url": "",
+    "themes": [
+      "energymat",
+      "design-opt"
+    ],
+    "summary": "We build SEARS, an open-source platform where several labs record, share, and version materials experiments in a common format so that algorithms can suggest the next experiment.",
+    "selected": false,
+    "preview": "",
+    "status": "published"
+  },
+  {
     "bibkey": "wang2025finding",
     "title": "Finding sustainable, resilient, and scalable solutions for future indoor agriculture",
     "authors": [
@@ -1596,34 +2519,6 @@
     "selected": false,
     "preview": "",
     "status": "published"
-  },
-  {
-    "bibkey": "yang2025molgen",
-    "title": "MolGen-Transformer: A molecule language model for the generation and latent space exploration of pi-conjugated molecules",
-    "authors": [
-      "Chih-Hsuan (Bella) Yang",
-      "Rebekah Duke",
-      "Parker Sornberger",
-      "Moses Ogbaje",
-      "Chad Risko",
-      "B. Ganapathysubramanian"
-    ],
-    "members": [
-      "baskar",
-      "chih-hsuan-yang"
-    ],
-    "year": 2025,
-    "venue": "ChemRxiv",
-    "doi": "10.26434/chemrxiv-2025-n0tnl",
-    "url": "",
-    "themes": [
-      "energymat",
-      "sciml"
-    ],
-    "summary": "We build a molecular language model that generates and explores new pi-conjugated molecules, widening the space of candidate materials for organic electronics.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
   },
   {
     "bibkey": "yang2025octree",
@@ -1674,7 +2569,7 @@
     "summary": "We extend the shifted boundary method, which avoids fitting a mesh exactly to complex shapes, to flows that also carry heat. It handles complicated geometries without the cost of remeshing.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "yang2025simulating",
@@ -1697,7 +2592,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "zaremehrjerdi2025large",
@@ -1742,38 +2637,6 @@
     "status": "preprint"
   },
   {
-    "bibkey": "zaremehrjerdi2025maizeear",
-    "title": "MaizeEar-SAM: Zero-Shot Maize Ear Phenotyping",
-    "authors": [
-      "Hossein Zaremehrjerdi",
-      "Lisa Coffey",
-      "Zaki Jubery",
-      "Huyu Liu",
-      "Jon Turkus",
-      "Kyle Linders",
-      "James C. Schnable",
-      "Patrick S. Schnable",
-      "B. Ganapathysubramanian"
-    ],
-    "members": [
-      "baskar",
-      "hossein-zaremehrjerdi",
-      "zaki-jubery"
-    ],
-    "year": 2025,
-    "venue": "arXiv (Cornell University)",
-    "doi": "10.48550/arxiv.2502.13399",
-    "url": "",
-    "themes": [
-      "phenotyping",
-      "cyberag"
-    ],
-    "summary": "We use a zero-shot segmentation model to measure maize ear yield traits from images without task-specific training, supporting genetics research and breeding.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
-  },
-  {
     "bibkey": "arshad2024evaluating",
     "title": "Evaluating Neural Radiance Fields for 3D Plant Geometry Reconstruction in Field Conditions",
     "authors": [
@@ -1802,7 +2665,7 @@
     "summary": "We evaluate neural radiance field methods for reconstructing plants in 3D from indoor to field conditions, showing where they capture the fine geometric detail phenotyping needs.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ayanlade2024multi",
@@ -2112,7 +2975,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "jignasu2024evaluating",
@@ -2200,7 +3063,7 @@
     "summary": "We combine multiple sensors over time for high-throughput phenotyping that detects water stress in soybean early, helping breeders and growers respond to drought.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "khara2024neufenet",
@@ -2226,7 +3089,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "khara2024neural",
@@ -2261,39 +3124,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
-  },
-  {
-    "bibkey": "khosravi2024aggym",
-    "title": "AgGym: An agricultural biotic stress simulation environment for ultra-precision management planning",
-    "authors": [
-      "Mahsa Khosravi",
-      "Matthew E. Carroll",
-      "Kai Liang Tan",
-      "Liza Van der Laan",
-      "Joscif Raigne",
-      "Daren S. Mueller",
-      "Arti Singh",
-      "Aditya Balu",
-      "B. Ganapathysubramanian",
-      "Asheesh Kumar Singh",
-      "Soumik Sarkar"
-    ],
-    "members": [
-      "baskar"
-    ],
-    "year": 2024,
-    "venue": "arXiv (Cornell University)",
-    "doi": "10.48550/arxiv.2409.00735",
-    "url": "",
-    "themes": [
-      "cyberag",
-      "design-opt"
-    ],
-    "summary": "We build AgGym, a simulation environment for crop biotic stress that lets managers plan ultra-precise, targeted use of fungicides, insecticides, and herbicides.",
-    "selected": false,
-    "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "kim2024direct",
@@ -2320,7 +3151,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "liu2024active",
@@ -2376,7 +3207,7 @@
     "summary": "We separate genotype-specific and environment-specific features when predicting plant traits, improving trait prediction over standard dimensionality-reduction methods.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "rabeh2024modeling",
@@ -2435,7 +3266,7 @@
     "summary": "We add out-of-distribution detection to insect classifiers so they flag unfamiliar species instead of guessing, making image-based pest identification more trustworthy.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "saleem2024class",
@@ -2465,7 +3296,7 @@
     "summary": "We develop a class-specific data augmentation strategy that picks the most effective image transformations for each plant stress category, improving deep learning classifiers for stress identification.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "tali2024flowbench",
@@ -3024,7 +3855,7 @@
     "summary": "We build CyRSoXS, a GPU-accelerated virtual instrument that simulates polarized resonant soft X-ray scattering, letting researchers link molecular structure to scattering signatures far faster than before.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "saurabh2023scalable",
@@ -3052,7 +3883,7 @@
     "summary": "We develop scalable adaptive algorithms for high-fidelity multiphase flow simulation, refining the mesh only where the interface needs it so large runs stay efficient on parallel machines.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "tan2023computational",
@@ -3110,7 +3941,7 @@
     "summary": "We made the shifted boundary method, which avoids fitting a mesh exactly to complex shapes, scalable on adaptive octree grids. It has grown into a family of solvers for flows and heat transfer over complicated geometries.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "young2023canopy",
@@ -3298,7 +4129,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "khanwale2022breakup",
@@ -3353,7 +4184,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "khanwale2022projection",
@@ -3382,7 +4213,7 @@
     "summary": "We develop a fast, stable time-stepping method for simulating two fluids that mix and separate, running on adaptive grids that add detail only where it is needed. This makes large two-phase flow simulations affordable.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "kim2022computational",
@@ -3434,7 +4265,7 @@
     "summary": "We formulate conservative contextual linear bandits for real-time decisions under adversarial contexts, guaranteeing safety constraints are met while the model keeps learning.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "liu2022how",
@@ -3568,7 +4399,7 @@
     "summary": "We release PARyOpt, a Python Bayesian optimization library built for remote, asynchronous, and expensive function evaluations such as large simulations.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "pokuri2022computational",
@@ -3797,7 +4628,7 @@
     "summary": "We train large neural PDE solvers across many GPUs using a distributed multigrid scheme, producing full-field solutions on very large three-dimensional domains.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "cho2021differentiableb",
@@ -4146,7 +4977,7 @@
     "summary": "We evaluate whether active learning reduces the labeling burden for image-based plant phenotyping, identifying where it helps and where it does not.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "riera2021deep",
@@ -4178,7 +5009,7 @@
     "summary": "We fuse multiple drone-image views with deep learning to estimate soybean seed yield in breeding trials, giving a faster alternative to manual harvest measurement.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ryno2021following",
@@ -4240,7 +5071,7 @@
     "summary": "We assess indoor SARS-CoV-2 transmission risk using accessible high-fidelity flow simulation, showing how airflow shapes exposure in occupied spaces.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "saurabh2021industrial",
@@ -4273,7 +5104,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "saurabh2021scalable",
@@ -4306,7 +5137,7 @@
     "summary": "We build scalable, highly adaptive finite element solvers for PDEs in and around arbitrary geometries, enabling accurate simulation on complex domains at large scale.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "sharma2021contaminant",
@@ -4358,7 +5189,7 @@
     "summary": "We predict crop yield by integrating genotype and weather data with recurrent neural networks, capturing how varieties respond across climates for breeding and monitoring.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "singh2021high",
@@ -4752,7 +5583,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "kim2020concentration",
@@ -5045,7 +5876,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "xu2020computational",
@@ -5474,7 +6305,7 @@
     "summary": "We identify plant diseases with an explainable 3D deep learning model on hyperspectral images, improving accuracy while revealing which spectral bands drive the prediction.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "noruzi2019nurbs",
@@ -5629,7 +6460,7 @@
     "summary": "We use interpretable deep learning to link the microstructure of organic solar cell films to their photovoltaic performance, guiding the search for better morphologies.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "shah2019encoding",
@@ -5702,7 +6533,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "sharma2019transferb",
@@ -6081,7 +6912,7 @@
     "summary": "We build a parallel-in-space-and-time adaptive finite element framework for nonlinear time-dependent PDEs, tailored for massively parallel computation.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "gao2018multirobotb",
@@ -6169,7 +7000,7 @@
     "summary": "We derive a linearised model for the inertial forces on a particle in a porous channel at moderate Reynolds number, informing particle transport in filtration and biology.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ghosal2018explainable",
@@ -6332,7 +7163,7 @@
     "summary": "We select the most informative hyperspectral bands with a genetic algorithm and support vector machine to detect charcoal rot in soybean, simplifying disease sensing.",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "pfeifer2018process",
@@ -7181,7 +8012,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "ackerman2016morphology",
@@ -8864,7 +9695,7 @@
     "summary": "",
     "selected": false,
     "preview": "",
-    "status": "preprint"
+    "status": "published"
   },
   {
     "bibkey": "zhao2012cantilever",

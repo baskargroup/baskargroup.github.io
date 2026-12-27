@@ -78,18 +78,19 @@ PREPRINT_DOI = {"10.1101", "10.21203", "10.2139", "10.22541", "10.26434",
 
 
 def classify_status(entry):
-    """published | preprint | other, for the publications status facet."""
+    """published | preprint | other, for the publications status facet.
+
+    A journal or conference DOI means published, even when the entry also
+    carries an arXiv `eprint` pointer. An `eprint` alone means preprint.
+    """
     doi = (entry.get("doi") or "").lower()
-    arxiv = entry.get("eprint") or ""
-    is_preprint_note = "preprint" in (entry.get("note") or "").lower()
-    if arxiv or doi.startswith("10.48550/arxiv") or is_preprint_note:
-        return "preprint"
-    prefix = doi.split("/")[0] if doi else ""
-    if prefix in PREPRINT_DOI:
+    if "preprint" in (entry.get("note") or "").lower():
         return "preprint"
     if doi:
-        return "published"
-    return "other"
+        is_preprint_doi = (doi.split("/")[0] in PREPRINT_DOI
+                           or doi.startswith(("10.48550/arxiv", "10.1002/essoar")))
+        return "preprint" if is_preprint_doi else "published"
+    return "preprint" if entry.get("eprint") else "other"
 
 
 def build():
