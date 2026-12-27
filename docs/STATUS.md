@@ -125,7 +125,7 @@ shows a bare README again, Pages got flipped back to building `main` — set it 
 3. **Impact stories + reach numbers** — `_impact/<slug>.md`, `_data/stats.yml`. Real figures only.
 4. **Funder logo wall** — upgrade the funding chips to logos once Baskar supplies company/state brand
    assets (drop into `assets/img/funding/`, add `logo:` to each funder in `_data/funding.yml`).
-5. **Hiring (Join page):** 1-2 PhD students next year + a back-end HPC/GPU engineer.
+5. **Hiring (Join page):** 1-2 PhD students next year. (Engineer role filled Dec 2026.)
 6. **Custom domain (optional):** can be layered on either later via CNAME (Settings -> Pages).
 7. **Minor:** impact stat "Open tools and datasets released: 12" vs 16 product pages — reconcile if
    desired (stat is CV-sourced). 122 abstract-less papers remain un-enriched (no fabrication).
