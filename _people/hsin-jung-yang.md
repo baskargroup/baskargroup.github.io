@@ -4,7 +4,7 @@ slug: hsin-jung-yang
 role: alumni
 alumni_type: phd
 grad_year: 2026
-placement: ""
+placement: "Intel"
 coadvisors: "Soumik Sarkar"
 links:
   site: "https://self-aware-complex-systems-lab.github.io/people/hsin-jung-yang/"
